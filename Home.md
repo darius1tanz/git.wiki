@@ -39,6 +39,41 @@ git show --format=oneline HEAD~3
 
 # Comparing commits
 
+git diff
+
+git diff  SHA-1
+
+git diff 123gji456 <filenmae>
+
+git diff 3453fgdg..gfjkge4r4 
+
+git diff -b SHA-1..SHA-2
+
+# Viewing and creating branches
+
+cat .git/HEAD
+
+# Creating and switching branches
+
+git checkout -b <nmae>
+
+# Comparing branches
+
+git diff master..new_dev
+
+git branch --merged
+
+# Renaming branches
+
+git branch -m <perivous> <new_branchName>
+
+# Deleting branches
+
+git branch -d -d <nameBranch>
+
+# Merging code
+
+git merge seo_title
 
 
 
