@@ -75,9 +75,21 @@ git branch -d -d <nameBranch>
 
 git merge seo_title
 
+# stashed changes
 
+git stash save "msg"
 
+git stash list
 
+git stash show <name> #showw by list command
 
+# Retrieving stashed changes
+
+git stash pop/apply #apply leave copy their 
+
+# Deleting stashed changes
+
+git stash drop <name>
+ git stash clear
 
  
